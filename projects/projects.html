@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="projects.css">
+        <title>Home | Prisha's Resume</title>
+    </head>
+    <body>
+    <div id="page-wrapper">
+        <header>
+            <h1>Prisha Sharma</h1>
+            <p>My Online Resume</p>
+        </header>
+        <div id="container">
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../education/education.html">Education</a></li>
+                    <li><a href="../projects/projects.html">Projects</a></li>
+                    <li><a href="../skills/skills.html">Skills</a></li>
+                    <li><a href="../employment/employment.html">Employment</a></li>
+                    <li><a href="../activities/activities.html">Activities</a></li>
+                    <li><a href="../achievements/achievements.html">Achievements</a></li>
+                </ul>
+            </nav>
+            <main>
+                <h3>Projects</h3>
+                <div id = "project-info">
+                    <p>
+                        <h4>SWE Match (Long-Term Project) | Sept 2022 – May 2023</h4>
+                        <br>
+                        <ul>
+                            <li>Designed an ML framework using K-means clustering for ovarian cancer diagnosis with slide images and tabular data.</li>
+                            <li>Conducted statistical analysis using Matplotlib and Scikit-learn to identify data patterns and improve algorithm reliability.</li>
+                            <li>Built a survival analysis model achieving 86% accuracy using clinical tabular datasets.</li>
+                            <li>Won 1st place among 8 teams after presenting the prototype to industry professionals.</li>
+                        </ul>
+                    </p>
+                    <br>
+                    <p>
+                        <h4>UTDStudy (Hackathon Project – HackUTD) | Nov 2022</h4>
+                        <h5>Software Engineering Intern</h5>
+                        <br>
+                        <ul>
+                            <li>Developed an exam study app in Java with calendar, file sharing, chat, and video/audio call features.</li>
+                            <li>Built a project showcase website using HTML, CSS, and JavaScript.</li>
+                            <li>Won 2nd place in the RingCentral challenge at HackUTD, the 3rd largest U.S. hackathon.</li>
+                        </ul>
+                    </p>
+                </div>
+                <div id="calculator">
+                    <h3>Calculator</h3>
+
+                    <div class="calc-row">
+                        <label for="num1">First Number:</label>
+                        <input type="text" id="num1" />
+                    </div>
+
+                    <div class="calc-row">
+                        <label for="num2">Second Number:</label>
+                        <input type="text" id="num2" />
+                    </div>
+
+                    <div class="calc-row button-row">
+                        <button onclick="addNumbers()">+</button>
+                        <button onclick="subtract()">−</button>
+                        <button onclick="multiply()">×</button>
+                        <button onclick="divide()">÷</button>
+                        <button onclick="power()">^</button>
+                        <button onclick="clearAll()">Clear</button>
+                    </div>
+
+                    <div class="calc-row">
+                        <h4 id="output">Result</h4>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+        <footer>
+            <p>All rights reserved by Prisha Sharma <a href="">Credits</a> &#169;</p>
+        </footer>
+    </div>
+    <script src="index.js"></script>
+    </body>
+</html>
